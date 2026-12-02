@@ -16,7 +16,7 @@ def main():
             "--distpath", str(output),
             "--workpath", str(root / "build" / platform.lower()),
             "--specpath", str(root),
-            "--name", "PasteDock", "--add-data", "assets:assets", "app.py",
+            "--name", "PasteDock", "--add-data", "assets:assets", "--add-data", "LICENSE:.", "app.py",
         ],
         cwd=root,
         check=True,

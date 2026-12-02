@@ -4,6 +4,8 @@
 
 Um dock flutuante para Windows e Linux. Guarde senhas em um cofre local, anote ideias, recupere textos e imagens que você copiou ou programe cliques sem sair da janela em que está trabalhando.
 
+Baixe o pacote para Linux ou Windows na [página de releases](https://github.com/IsaelSousa/paste-dock/releases/latest).
+
 ## Por dentro do dock
 
 **Notas rápidas · tema Atlântico**
@@ -94,3 +96,7 @@ python3 -m venv .venv
 No sistema de destino, use o Python do ambiente virtual para instalar `pyinstaller` e executar `package.py`. O pacote sai em `dist/` como ZIP no Windows e como `.tar.gz` no Linux. Extraia o arquivo inteiro e execute `PasteDock.exe` ou `PasteDock` dentro da pasta extraída. No Linux, o pacote usa as bibliotecas gráficas do sistema e deve ser gerado em uma distribuição com glibc igual ou anterior à do destino. No Debian, a compilação também requer a biblioteca compartilhada da versão de Python usada, como `libpython3.13`.
 
 Para gerar o instalador do Windows, execute `makensis installer.nsi` depois de construir o pacote do Windows. Ele cria `dist/PasteDock-Setup.exe` e instala o app apenas para o usuário atual. A desinstalação preserva o cofre.
+
+## Licença
+
+[MIT](LICENSE).
