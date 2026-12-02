@@ -1,6 +1,6 @@
 Unicode true
 Name "Paste Dock"
-OutFile "dist/PasteDock-Setup.exe"
+OutFile "dist\PasteDock-Setup.exe"
 InstallDir "$LOCALAPPDATA\Programs\Paste Dock"
 RequestExecutionLevel user
 Page instfiles
@@ -10,9 +10,9 @@ UninstPage instfiles
 Section
   SetShellVarContext current
   SetOutPath "$INSTDIR"
-  File "dist/windows/PasteDock/PasteDock.exe"
+  File "dist\windows\PasteDock\PasteDock.exe"
   SetOutPath "$INSTDIR\_internal"
-  File /r "dist/windows/PasteDock/_internal/*"
+  File /r "dist\windows\PasteDock\_internal\*"
   SetOutPath "$INSTDIR"
   WriteUninstaller "$INSTDIR\Uninstall.exe"
   CreateDirectory "$SMPROGRAMS\Paste Dock"
