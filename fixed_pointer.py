@@ -1,4 +1,3 @@
-"""Wayland fixed-position mouse worker. The desktop authorizes the session."""
 import asyncio
 import json
 import sys
