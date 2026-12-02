@@ -1,8 +1,32 @@
-<img src="assets/icon.svg" width="64" height="64" alt="">
+<img src="assets/icon.svg" width="64" height="64" alt="Ícone do Paste Dock">
 
-# paste-dock
+# Paste Dock
 
-Dock lateral para guardar senhas localmente e digitá-las em outros aplicativos.
+Um dock flutuante para Windows e Linux. Guarde senhas em um cofre local, anote ideias, recupere textos e imagens que você copiou ou programe cliques sem sair da janela em que está trabalhando.
+
+## Por dentro do dock
+
+**Notas rápidas · tema Atlântico**
+
+Abra o editor pela barra lateral e comece a escrever. O texto é salvo automaticamente em um arquivo local separado do cofre.
+
+<img src="docs/screenshots/notes.png" width="444" alt="Painel de notas com uma lista de tarefas e os atalhos na lateral">
+
+**Área de transferência · tema Jardim**
+
+Ative o histórico para guardar até 20 itens na memória. Selecione uma linha para ver a prévia e use **Copiar item** para reutilizá-la. Você pode pausar a captura ou limpar a lista. O histórico é descartado ao fechar o app.
+
+<img src="docs/screenshots/clipboard.png" width="444" alt="Histórico da área de transferência com três textos e a prévia do item selecionado">
+
+**Autoclicker · tema Ameixa**
+
+Escolha o intervalo entre os cliques e se eles devem seguir o cursor ou atingir um ponto fixo. Em **Avançado**, ajuste o botão do mouse, o atraso inicial e o número de repetições.
+
+<img src="docs/screenshots/clicker.png" width="444" alt="Controles do autoclicker com intervalo de 100 milissegundos e modo Seguir cursor">
+
+Troque as cores em **Ajustes → Tema**. Além dos três temas das capturas, **Papel** oferece uma opção clara.
+
+## Primeiros passos com o cofre
 
 1. Clique no botão circular da borda para mostrar os ícones. Abra o **Cofre** pelo cadeado e crie uma senha mestra de pelo menos 12 caracteres.
 2. Adicione uma entrada com apelido e senha. Clique no apelido e foque o campo de destino durante a contagem.
@@ -10,9 +34,7 @@ Dock lateral para guardar senhas localmente e digitá-las em outros aplicativos.
 
 **Fechar o cofre ao selecionar uma senha** vem ativado nos Ajustes. A tela do cofre se recolhe e a digitação continua agendada. Clique no cadeado para reabrir a tela e acessar **Cancelar digitação**.
 
-**Notas rápidas** salva automaticamente um bloco de texto local, em um arquivo separado do cofre criptografado.
-
-**Área de transferência** mantém até 20 textos e imagens recentes em memória quando você ativa o histórico. Selecione um item para ver a prévia e clique em **Copiar item** para reutilizá-lo. **Pausar histórico** impede novas capturas e **Limpar** apaga a lista. O histórico é descartado quando o app fecha. No Linux, a captura depende de o ambiente gráfico disponibilizar o conteúdo ao aplicativo.
+## Controles do dock
 
 No Windows e no X11, um processo separado lê o conteúdo copiado. Se o aplicativo de origem demorar mais de três segundos para responder, a leitura é descartada.
 
@@ -24,7 +46,9 @@ O **Autoclicker** oferece cliques simples, duplos e triplos com os botões esque
 
 O ponto vermelho no botão principal indica que o autoclicker está ativo. Clique nele com o botão direito ou clique no ícone de parada do dock para interromper. As opções de botão, tipo de clique, atraso, repetição e variação ficam em **Avançado**.
 
-O app começa com atraso de 3 segundos. O botão **Cancelar digitação** interrompe a operação a qualquer momento. A digitação também para se a janela de destino mudar durante o envio. Em navegadores, campos diferentes podem compartilhar a mesma janela nativa. Mantenha o campo desejado em foco até concluir.
+## Proteção do cofre
+
+A digitação de uma senha começa com atraso de 3 segundos. O botão **Cancelar digitação** interrompe a operação a qualquer momento. A digitação também para se a janela de destino mudar durante o envio. Em navegadores, campos diferentes podem compartilhar a mesma janela nativa. Mantenha o campo desejado em foco até concluir.
 
 O cofre é criptografado com AES-GCM e a chave é derivada da senha mestra com scrypt. Quando desbloqueado, use **Bloquear após** para definir de 1 a 1.440 minutos sem interação com o painel. O padrão é 5 minutos. O botão do cadeado bloqueia imediatamente. As senhas são digitadas sem passar pela área de transferência. Guarde a senha mestra, pois ela é necessária para recuperar o conteúdo do cofre.
 
@@ -40,7 +64,16 @@ No Debian e Ubuntu, instale `libxdo3` e as bibliotecas gráficas do Qt necessár
 
 ## Executar a partir do código
 
-Com Python 3.10 ou superior, rode no Windows:
+Clone o repositório e entre na pasta do projeto.
+
+```sh
+git clone https://github.com/IsaelSousa/paste-dock.git
+cd paste-dock
+```
+
+Com Python 3.10 ou superior, execute os comandos da sua plataforma.
+
+**Windows**
 
 ```powershell
 python -m venv .venv
@@ -48,7 +81,7 @@ python -m venv .venv
 .venv\Scripts\python app.py
 ```
 
-No Linux:
+**Linux**
 
 ```sh
 python3 -m venv .venv
