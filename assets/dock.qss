@@ -1,0 +1,232 @@
+#dockPanel {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 ${top}, stop:1 ${base});
+    border: 1px solid ${line};
+    border-radius: 19px;
+}
+
+#dockPanel QLabel, #dockPanel QCheckBox {
+    color: ${ink};
+    font-size: 13px;
+}
+
+#dockHeader {
+    border-bottom: 1px solid ${line};
+}
+
+#dockPanel #headerIcon {
+    background: ${badge};
+    border-radius: 9px;
+}
+
+#dockPanel #dockTitle {
+    color: ${ink};
+    font-size: 18px;
+    font-weight: 600;
+}
+
+#dockPanel #sectionTitle {
+    color: ${ink};
+    font-weight: 600;
+    padding: 4px 0 2px;
+}
+
+#dockPanel #mutedText, #dockPanel #dockStatus {
+    color: ${muted};
+    font-size: 12px;
+}
+
+#dockToggle {
+    background: ${badge};
+    border: 1px solid ${accent};
+    border-radius: 22px;
+}
+
+#dockToggle:hover, #dockToggle:focus {
+    background: ${active};
+    border-color: ${accent};
+}
+
+#dockShortcut {
+    background: ${rail};
+    border: 1px solid ${line};
+    border-radius: 22px;
+}
+
+#dockShortcut:hover, #dockShortcut:focus {
+    background: ${badge};
+    border-color: ${accent};
+}
+
+#dockShortcut:checked {
+    background: ${badge};
+    border-color: ${accent};
+}
+
+#dockPanel QPushButton {
+    background: ${surface};
+    color: ${ink};
+    border: 1px solid ${line};
+    border-radius: 8px;
+    min-height: 27px;
+    padding: 0 9px;
+}
+
+#dockPanel QPushButton:hover, #dockPanel QPushButton:focus {
+    background: ${hover};
+    border-color: ${accent};
+}
+
+#dockPanel #unlockButton, #dockPanel QPushButton:checked {
+    background: ${hover};
+    border-color: ${accent};
+}
+
+#dockPanel QPushButton:disabled, #dockPanel QCheckBox:disabled {
+    color: ${muted};
+}
+
+#dockPanel #roundButton, #dockPanel #secondaryAction, #dockPanel #entryButton {
+    background: transparent;
+    border: 1px solid transparent;
+}
+
+#dockPanel #roundButton {
+    padding: 0;
+    font-size: 16px;
+}
+
+#dockPanel QComboBox, #dockPanel QSpinBox {
+    background: ${field};
+    color: ${ink};
+    border: 1px solid ${line};
+    border-radius: 8px;
+    min-height: 25px;
+    padding-left: 7px;
+}
+
+#dockPanel QComboBox QAbstractItemView {
+    background: ${field};
+    color: ${ink};
+    selection-background-color: ${action};
+    selection-color: white;
+}
+
+#dockPanel #roundButton:hover, #dockPanel #roundButton:focus,
+#dockPanel #secondaryAction:hover, #dockPanel #secondaryAction:focus,
+#dockPanel #entryButton:hover, #dockPanel #entryButton:focus {
+    background: ${hover};
+    border-color: ${line};
+}
+
+#dockPanel #entryButton, #dockPanel #secondaryAction {
+    text-align: left;
+}
+
+#dockPanel #vaultRow {
+    border-bottom: 1px solid ${line};
+}
+
+#dockPanel QCheckBox {
+    spacing: 8px;
+    padding: 4px 0;
+}
+
+#dockPanel QCheckBox::indicator {
+    width: 13px;
+    height: 13px;
+    background: ${field};
+    border: 1px solid ${handle};
+    border-radius: 3px;
+}
+
+#dockPanel QCheckBox::indicator:checked {
+    background: ${accent};
+    border: 1px solid ${accent};
+}
+
+#dockPanel QCheckBox::indicator:focus, #dockPanel QCheckBox::indicator:hover {
+    border-color: ${accent};
+}
+
+#dockPanel QKeySequenceEdit QLineEdit, #dockPanel QLineEdit, #dockPanel QPlainTextEdit, #dockPanel QListWidget {
+    background: ${field};
+    color: ${ink};
+    selection-background-color: ${action};
+    selection-color: white;
+    border: 1px solid ${line};
+    border-radius: 8px;
+    min-height: 25px;
+    padding: 2px 7px;
+}
+
+#dockPanel QLineEdit:focus, #dockPanel QPlainTextEdit:focus, #dockPanel QListWidget:focus {
+    border-color: ${accent};
+}
+
+#dockPanel #notesEditor {
+    padding: 9px 10px;
+}
+
+#dockPanel QListWidget::item {
+    padding: 5px;
+}
+
+#dockPanel QListWidget::item:selected {
+    background: ${action};
+    color: white;
+}
+
+#dockPanel QScrollArea, #entryViewport, #entryContent {
+    background: transparent;
+}
+
+#dockPanel QScrollBar:vertical {
+    background: transparent;
+    width: 7px;
+    margin: 2px 0;
+}
+
+#dockPanel QScrollBar::handle:vertical {
+    background: ${handle};
+    border-radius: 3px;
+    min-height: 20px;
+}
+
+#dockPanel QScrollBar::add-line:vertical, #dockPanel QScrollBar::sub-line:vertical {
+    height: 0;
+}
+
+#dockPanel QScrollBar::add-page:vertical, #dockPanel QScrollBar::sub-page:vertical {
+    background: transparent;
+}
+
+#dockPanel #panelClose {
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    color: ${muted};
+    font-size: 13px;
+    font-weight: 600;
+    min-height: 0;
+    padding: 0;
+}
+
+#dockPanel #panelClose:hover, #dockPanel #panelClose:focus {
+    background: ${hover};
+    border-color: ${accent};
+}
+
+#dockPanel #unlockButton, #dockPanel #clickerAction {
+    background: ${action};
+    color: white;
+    border-color: ${accent};
+}
+
+#dockPanel #unlockButton:hover, #dockPanel #clickerAction:hover {
+    background: ${active};
+}
+
+#dockPanel #clickerAction:disabled {
+    background: ${surface};
+    border-color: ${line};
+}

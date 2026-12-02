@@ -1,4 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#2563eb"/>
-  <text x="32" y="32" dy="0.35em" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="26" font-weight="600" fill="#ffffff">PD</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="tile" x2=".9" y2="1"><stop stop-color="#395ecc"/><stop offset="1" stop-color="#19275c"/></linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#tile)" stroke="#7794ee" stroke-width="2"/>
+  <rect x="10" y="19" width="8" height="27" rx="4" fill="#72e6d2"/>
+  <path d="M24 17h15l10 10v15a4 4 0 0 1-4 4H24a4 4 0 0 1-4-4V21a4 4 0 0 1 4-4Z" fill="#859eea"/>
+  <path d="M29 22h15l10 10v15a4 4 0 0 1-4 4H29a4 4 0 0 1-4-4V26a4 4 0 0 1 4-4Z" fill="#f3f7ff"/>
+  <path d="M44 22v8a2 2 0 0 0 2 2h8Z" fill="#acc3ff"/>
+  <path d="M32 38h14m-14 6h9" fill="none" stroke="#395388" stroke-width="3" stroke-linecap="round"/>
 </svg>
